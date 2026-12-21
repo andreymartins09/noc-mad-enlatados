@@ -27,7 +27,7 @@ export default function UniversoPage() {
               Um caderno de arte dentro da marca. Páginas soltas, entrevistas e o exercício de tratar roupa como publicação periódica.
             </p>
             <div style={{ marginTop: "1.5rem" }}>
-              <Link href="/produto/revista-mad-mag-002" className="btn btn--blue">
+              <Link href="/produto/revista-mad-mag-001" className="btn btn--blue">
                 <span>Comprar edição 002</span>
               </Link>
             </div>
@@ -52,7 +52,7 @@ export default function UniversoPage() {
               Homenagem iconográfica tratada como cartaz de arquivo. O ídolo popular transformado em estampa de alta densidade.
             </p>
             <div style={{ marginTop: "1.2rem" }}>
-              <Link href="/loja?colecao=col-maradona" className="ulink">
+              <Link href="/loja?colecao=mad-x-maradona" className="ulink">
                 Ver peças da collab ↗
               </Link>
             </div>
@@ -63,14 +63,14 @@ export default function UniversoPage() {
           <div className="univ-card__meta">
             <span className="kicker">Manifesto</span>
             <h2 className="display" style={{ fontSize: "2.2rem", marginTop: "0.4rem" }}>
-              Rua e Ruído
+              03 — 2026
             </h2>
             <p className="prose" style={{ marginTop: "0.75rem" }}>
               Fotografia analógica e tipografia de jornal popular. A cidade como matéria-prima de cada silhueta.
             </p>
             <div style={{ marginTop: "1.2rem" }}>
-              <Link href="/colecoes/rua-e-ruido" className="ulink">
-                Ler manifesto ↗
+              <Link href="/colecoes/03-2026" className="ulink">
+                Ver coleção ↗
               </Link>
             </div>
           </div>

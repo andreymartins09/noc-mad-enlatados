@@ -42,6 +42,7 @@ export type PrintStyle =
   | "crosshatch";
 
 export interface ProductColorway {
+  photo?: string;
   /** Nome em português, ex.: "Off-white", "Preto" */
   name: string;
   /** Cor do tecido */
@@ -75,8 +76,8 @@ export interface Product {
   colorwayBack?: ProductColorway;
   available: boolean;
   featured?: boolean;
-  /** Aviso permanente: peça de demonstração */
-  demo: true;
+  /** Identifica peças de demonstração */
+  demo: boolean;
   /** Posição editorial na grade da loja (1–4) para ritmo visual */
   editorialSpan?: 1 | 2 | 3 | 4;
 }
@@ -88,5 +89,5 @@ export interface Collection {
   subtitle: string;
   year: string;
   statement: string;
-  demo: true;
+  demo: boolean;
 }

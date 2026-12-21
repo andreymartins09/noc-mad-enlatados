@@ -74,27 +74,27 @@ export default function ProductDetail({ product, related }: ProductDetailProps) 
                     palette={product.colorwayBack}
                     id={`pdp-${product.id}`}
                     variant="back"
-                    alt={`${product.name} (costas)`}
+                    alt={`${product.name} (foto 2)`}
                   />
                 </div>
               )}
             </div>
 
             {product.colorwayBack && (
-              <div className="pdp-switcher" role="group" aria-label="Visualizar frente ou costas">
+              <div className="pdp-switcher" role="group" aria-label="Visualizar fotos">
                 <button
                   type="button"
                   className={`pdp-switchBtn${side === "front" ? " is-on" : ""}`}
                   onClick={() => setSide("front")}
                 >
-                  Frente
+                  Foto 1
                 </button>
                 <button
                   type="button"
                   className={`pdp-switchBtn${side === "back" ? " is-on" : ""}`}
                   onClick={() => setSide("back")}
                 >
-                  Costas
+                  Foto 2
                 </button>
               </div>
             )}
@@ -172,7 +172,7 @@ export default function ProductDetail({ product, related }: ProductDetailProps) 
             <div className="pdp-demoNotice">
               <p className="demo-flag">Demonstração</p>
               <p className="pdp-demoText">
-                Peça fictícia de demonstração. Nenhum pagamento real é processado.
+                Catálogo de referência. Nenhum pagamento real é processado.
               </p>
             </div>
           </div>

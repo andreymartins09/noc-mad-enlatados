@@ -55,7 +55,7 @@ export default function Cursor() {
     };
 
     const resolve = (el: HTMLElement | null) => {
-      if (!el) return setState("default");
+      if (!(el instanceof Element)) return setState("default");
       if (el.closest("[data-cursor-hidden]")) return setState("hidden");
       if (el.closest("[data-cursor-drag]"))
         return setState("drag", el.closest<HTMLElement>("[data-cursor-drag]")?.dataset.cursorDrag ?? "arraste");

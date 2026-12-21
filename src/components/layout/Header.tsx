@@ -67,26 +67,7 @@ export default function Header() {
         <div className="site-header__inner">
           <Link href="/" className="brand" aria-label="MAD Enlatados — início">
             <span className="brand__mark" aria-hidden="true">
-              <svg viewBox="0 0 40 40" width="26" height="26" fill="none">
-                <rect
-                  x="1.2"
-                  y="1.2"
-                  width="37.6"
-                  height="37.6"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                />
-                <path
-                  d="M8 30 L8 12 L14.5 21.5 L20 12 L20 30"
-                  stroke="currentColor"
-                  strokeWidth="2.2"
-                  strokeLinecap="square"
-                />
-                <path d="M24 12 L24 30 L33 30" stroke="currentColor" strokeWidth="2.2" />
-              </svg>
-            </span>
-            <span className="brand__word">
-              MAD<span className="brand__thin"> ENLATADOS</span>
+              <img src="/images/mad.svg" width="94" height="30" alt="" />
             </span>
           </Link>
 
@@ -204,12 +185,12 @@ export default function Header() {
             <div className="megamenu__promo">
               <p className="kicker">Destaque</p>
               <p className="megamenu__promoTitle">
-                Selva
+                04 —
                 <br />
-                Cruel
+                2026
               </p>
               <Link
-                href="/colecoes/selva-cruel"
+                href="/colecoes/04-2026"
                 className="megamenu__promoCta"
                 tabIndex={shopOpen ? 0 : -1}
               >

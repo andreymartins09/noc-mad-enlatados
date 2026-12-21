@@ -5,7 +5,7 @@ interface GarmentArtProps {
   kind: GarmentKind;
   print: PrintStyle;
   seed: string;
-  palette: { fabric: string; print: string; accent: string };
+  palette: { photo?: string; fabric: string; print: string; accent: string };
   id: string;
   variant?: "front" | "back";
   className?: string;
@@ -27,6 +27,14 @@ export default function GarmentArt({
   className,
   alt,
 }: GarmentArtProps) {
+  if (palette.photo) {
+    return (
+      <div className={className} style={{ width: "100%", height: "100%" }}>
+        <img src={palette.photo} alt={alt ?? ""} loading="lazy" decoding="async"
+          style={{ width: "100%", height: "100%", objectFit: "contain", mixBlendMode: "multiply" }} />
+      </div>
+    );
+  }
   const svg = renderGarment({ kind, print, seed, palette, id, variant });
   return (
     <div

@@ -255,6 +255,7 @@
 }
 
 .pdp-art {
+  mix-blend-mode: multiply;
   position: absolute;
   inset: 0;
   padding: 10% 8% 6%;

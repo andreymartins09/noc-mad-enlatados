@@ -11,7 +11,7 @@ export const categories: CategoryDef[] = [
   { slug: "camisetas", label: "Camisetas", short: "Camisetas" },
   { slug: "baby-tee", label: "Baby Tees", short: "Baby Tee" },
   { slug: "camisas", label: "Camisas", short: "Camisas" },
-  { slug: "moletons", label: "Moletons", short: "Moletons" },
+  { slug: "moletons", label: "Parte de cima", short: "Parte de cima" },
   { slug: "calcas", label: "Calças", short: "Calças" },
   { slug: "bermudas", label: "Bermudas", short: "Bermudas" },
   { slug: "jerseys", label: "Jerseys", short: "Jerseys" },

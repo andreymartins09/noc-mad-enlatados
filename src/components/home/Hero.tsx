@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 import HeroCanvas from "@/components/webgl/HeroCanvas";
 
 const TICKER = [
-  "COLEÇÃO SELVA CRUEL",
+  "COLEÇÃO 04 — 2026",
   "ESTAMPARIA ABERTA",
   "PEÇAS EM SÉRIE CURTA",
   "FEITO NO BRASIL",

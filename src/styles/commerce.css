@@ -29,6 +29,7 @@
 }
 
 .pcard__art {
+  mix-blend-mode: multiply;
   position: absolute;
   inset: 0;
   padding: 12% 8% 6%;
@@ -41,12 +42,12 @@
   transform: translate3d(0, 12px, 0) scale(1.02);
 }
 
-.pcard__media:hover .pcard__art--front {
+.pcard__media[data-side="back"] .pcard__art--front {
   opacity: 0;
   transform: translate3d(0, -12px, 0) scale(1.02);
 }
 
-.pcard__media:hover .pcard__art--back {
+.pcard__media[data-side="back"] .pcard__art--back {
   opacity: 1;
   transform: none;
 }
@@ -72,6 +73,10 @@
 
 .pcard.is-sold .pcard__art {
   filter: grayscale(1) contrast(0.82);
+}
+
+.pcard.is-sold [data-side="front"] .pcard__art--front,
+.pcard.is-sold [data-side="back"] .pcard__art--back {
   opacity: 0.72;
 }
 

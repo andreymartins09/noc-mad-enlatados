@@ -83,10 +83,7 @@ export default function Footer() {
           <p>
             <strong>Aviso.</strong> Este é um projeto de portfólio independente e não
             oficial da NOC. Não foi encomendado, aprovado ou endossado pela MAD
-            Enlatados. Nomes de produtos, preços e disponibilidade são conteúdo
-            fictício de demonstração e não representam ofertas reais. Nenhum
-            pagamento é processado e nenhum dado pessoal é coletado. Todas as
-            imagens são arte vetorial original gerada para este conceito.
+            Enlatados. Produtos e fotos da MAD Enlatados. Preços e disponibilidade podem mudar. Checkout simulado, sem pagamento real.
           </p>
           <p className="site-footer__legal">
             © {year} NOC Studio · Feito no Brasil

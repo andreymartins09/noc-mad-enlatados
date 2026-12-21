@@ -16,11 +16,11 @@ interface ProductCardProps {
 }
 
 export default function ProductCard({ product, variant = "grid" }: ProductCardProps) {
-  const [side, setSide] = useState<"front" | "back">("front");
+  const [side, setSide] = useState<"front" | "back" | null>(null);
   const [hover, setHover] = useState(false);
   const openCart = useCart((s) => s.open);
   const discount = product.compareAt ? discountPercent(product.price, product.compareAt) : 0;
-  const shown = hover && product.colorwayBack ? "back" : side;
+  const shown = side ?? (hover && product.colorwayBack ? "back" : "front");
 
   return (
     <article
@@ -28,12 +28,13 @@ export default function ProductCard({ product, variant = "grid" }: ProductCardPr
       onMouseEnter={() => setHover(true)}
       onMouseLeave={() => {
         setHover(false);
-        setSide("front");
+        setSide(null);
       }}
     >
       <Link
         href={`/produto/${product.slug}`}
         className="pcard__media"
+        data-side={shown}
         data-cursor="ver peça"
         aria-label={`${product.name} — ${formatBRL(product.price)}`}
       >
@@ -65,7 +66,7 @@ export default function ProductCard({ product, variant = "grid" }: ProductCardPr
           {!product.available && <span className="pcard__tag">Esgotado</span>}
         </div>
 
-        <div className="pcard__sideToggle" role="group" aria-label="Alternar frente e costas">
+        <div className="pcard__sideToggle" role="group" aria-label="Alternar fotos">
           <button
             type="button"
             className={`pcard__sideBtn${shown === "front" ? " is-on" : ""}`}
@@ -75,10 +76,10 @@ export default function ProductCard({ product, variant = "grid" }: ProductCardPr
               e.preventDefault();
               setSide("front");
             }}
-            aria-label="Ver frente"
+            aria-label="Ver foto 1"
             aria-pressed={shown === "front"}
           >
-            Frente
+            Foto 1
           </button>
           {product.colorwayBack && (
             <button
@@ -90,10 +91,10 @@ export default function ProductCard({ product, variant = "grid" }: ProductCardPr
                 e.preventDefault();
                 setSide("back");
               }}
-              aria-label="Ver costas"
+              aria-label="Ver foto 2"
               aria-pressed={shown === "back"}
             >
-              Costas
+              Foto 2
             </button>
           )}
         </div>

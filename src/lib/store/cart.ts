@@ -91,7 +91,7 @@ export const useCart = create<CartState>()(
       setHydrated: () => set({ hydrated: true }),
     }),
     {
-      name: "mad-cart-v1",
+      name: "mad-cart-shopify-v1",
       storage: createJSONStorage(() => localStorage),
       partialize: (s) => ({ lines: s.lines }),
       onRehydrateStorage: () => (state) => {
