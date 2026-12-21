@@ -1,0 +1,25 @@
+2:"$Sreact.fragment"
+3:I[7608,[],""]
+4:I[7502,[],""]
+c:I[6581,[],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[6581,[],"$10"]
+12:"MetadataBoundary"
+13:I[6581,[],"$12"]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":["$Lb",null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"camiseta-che%E2%84%A2-off-white","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"produto","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe6"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CAMISETA CHE™ (OFF-WHITE) · MAD Enlatados"}],["$","meta","1",{"name":"description","content":"Camiseta Camiseta com modelagem regular, confeccionada em malha 100% algodão, com gramatura de 180g/m². Peça tag laranja"}],["$","meta","2",{"name":"author","content":"NOC Studio"}],["$","meta","3",{"name":"keywords","content":"streetwear,moda independente,MAD Enlatados,NOC,experiência digital,WebGL"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"property":"og:title","content":"MAD ENLATADOS — Experiência Digital"}],["$","meta","6",{"property":"og:description","content":"Streetwear independente brasileiro em uma experiência WebGL imersiva. Conceito de portfólio não oficial da NOC."}],["$","meta","7",{"property":"og:locale","content":"pt_BR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"MAD ENLATADOS — Experiência Digital"}],["$","meta","11",{"name":"twitter:description","content":"Streetwear independente brasileiro em uma experiência WebGL imersiva. Conceito de portfólio não oficial da NOC."}]]}]}],null]}],null]}],"p":"$@14","v":null,"s":"$7"}},"u":"$@15","b":"VaAB_xG5awPPMGZCYsrgM"}
+b:E{"digest":"NEXT_HTTP_ERROR_FALLBACK;404"}
+e:null
+15:true
+7:300
+7:C
+9:"$undefined"
+5:"$undefined"
+14:"$undefined"
+f:"$undefined"
