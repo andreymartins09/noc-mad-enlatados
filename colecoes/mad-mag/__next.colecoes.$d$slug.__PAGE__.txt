@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:I[7608,[],""]
+4:I[7502,[],""]
+b:"static/chunks/137-44ec82a161b5c162.js"
+c:"static/chunks/403-972dc6cbfa0ddcf9.js"
+d:"static/chunks/990-13574ddff3341ad0.js"
+e:"static/chunks/app/colecoes/%5Bslug%5D/page-a38613f870cc6a02.js"
+f:I[8137,["137","$b","403","$c","990","$d","456","$e"],""]
+10:I[1175,["137","$b","403","$c","990","$d","456","$e"],"default"]
+11:I[6581,[],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[6581,[],"$15"]
+17:"MetadataBoundary"
+18:I[6581,[],"$17"]
+6:X
+6:C
+7:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"section shell","children":[["$","nav",null,{"className":"breadcrumb","aria-label":"Breadcrumb","children":[["$","$Lf",null,{"href":"/","children":"Início"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","$Lf",null,{"href":"/colecoes","children":"Coleções"}],["$","span",null,{"aria-hidden":"true","children":"/"}],["$","span",null,{"children":"MAD MAG"}]]}],["$","header",null,{"className":"shop-head","style":{"marginBottom":"3rem"},"children":[["$","div",null,{"children":[["$","p",null,{"className":"kicker","children":["MAD Enlatados"," · ",""]}],["$","h1",null,{"className":"display shop-title","children":"MAD MAG"}]]}],["$","p",null,{"className":"shop-count tabular","children":[1," ","peça"]}]]}],["$","div",null,{"className":"col-detailStatement","children":["$","p",null,{"className":"display--serif","style":{"fontSize":"var(--step-2)"},"children":["“","REVISTA MAD MAG 002","”"]}]}],["$","div",null,{"className":"shop-grid","style":{"marginTop":"3rem"},"children":[["$","$L10","7721420783679",{"product":{"id":"7721420783679","slug":"revista-mad-mag-001","name":"REVISTA MAD MAG 002","category":"acessorios","collectionIds":["03-2026","mad-mag"],"kind":"cap","print":"halftone","price":15900,"description":"Dando continuidade ao nosso desejo de aproximar expressões, compartilhar perspectivas e criar um espaço catalogativo jovem, anunciamos a segunda edição da MadMag Com os olhos voltados para o Brasil, mas sem fronteira para o dialogo imagético, reunimos novamente +30 artistas do Brasil, Russia, Japão, Inglaterra, Alemanha e França Agradecimentos Nike Crocs Bako cosmeticos E a todo mundo, do passado, presente e futuro, que fez, faz e fará deste um projeto conjunto, permitindo mostrar nossa versão da história e dos encontros que vêm construindo tudo isso até aqui. Projeto grafico e sobrecapa por @joy_kisss_ e Aleksandra Linden Capa por @ry4n___t LANÇAMENTO DIA 26/11 EM SÃO PAULO","specs":["REVISTA MAD MAG 002","03 2026","MAD MAG"],"sizes":["Único"],"available":true,"demo":false,"featured":false,"colorway":{"name":"MAD","fabric":"#eee9dd","print":"#141312","accent":"#ff4d00","photo":"/images/products/39399497105471.png"},"colorwayBack":{"name":"MAD","fabric":"#eee9dd","print":"#141312","accent":"#ff4d00","photo":"/images/products/39399497072703.jpg"}}}]]}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$7"}}]]
+8:[["children",{"s":{"n":"slug","t":"d","k":"mad-mag","s":[]},"h":96,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@9","v":"$6","s":"$7"},"c":"$Qa"}]]
+1:[["children",{"s":"colecoes","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@5","v":"$6","s":"$7"},"c":"$Q8"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3efe6"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"MAD MAG — Coleções · MAD Enlatados"}],["$","meta","1",{"name":"description","content":"REVISTA MAD MAG 002"}],["$","meta","2",{"name":"author","content":"NOC Studio"}],["$","meta","3",{"name":"keywords","content":"streetwear,moda independente,MAD Enlatados,NOC,experiência digital,WebGL"}],["$","meta","4",{"name":"robots","content":"noindex, nofollow"}],["$","meta","5",{"property":"og:title","content":"MAD ENLATADOS — Experiência Digital"}],["$","meta","6",{"property":"og:description","content":"Streetwear independente brasileiro em uma experiência WebGL imersiva. Conceito de portfólio não oficial da NOC."}],["$","meta","7",{"property":"og:locale","content":"pt_BR"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"MAD ENLATADOS — Experiência Digital"}],["$","meta","11",{"name":"twitter:description","content":"Streetwear independente brasileiro em uma experiência WebGL imersiva. Conceito de portfólio não oficial da NOC."}]]}]}],null]}],null]}],"p":"$@19","v":null,"s":"$7"}},"u":"$@1a","b":"VaAB_xG5awPPMGZCYsrgM"}
+13:null
+1a:true
+7:300
+7:C
+9:"$undefined"
+5:"$undefined"
+19:"$undefined"
+14:"$undefined"
