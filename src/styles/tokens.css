@@ -1,0 +1,77 @@
+/* ============================================================================
+   MAD ENLATADOS — DESIGN TOKENS
+   Paleta derivada da identidade real da marca (site oficial):
+   #262626 tinta · #f5f5f5 papel · #ffe6e6 rosa · #fffce7 creme · #0000ff azul
+   ========================================================================== */
+
+:root {
+  /* — Tinta & papel — */
+  --ink: #141312;
+  --ink-soft: #2b2825;
+  --ink-mute: #6d675f;
+  --paper: #f3efe6;
+  --paper-warm: #fbf7ec;
+  --paper-deep: #e6dfd0;
+  --paper-card: #ffffff;
+
+  /* — Cores de impressão (riso / serigrafia) — */
+  --blue: #1212ff;
+  --blue-deep: #0a0a94;
+  --pink: #ffe2e4;
+  --pink-hot: #ff9fb0;
+  --orange: #ff4d00;
+  --yellow: #ffe45c;
+  --green: #0f6b4f;
+
+  /* — Traços e sombras — */
+  --rule: rgba(20, 19, 18, 0.14);
+  --rule-soft: rgba(20, 19, 18, 0.08);
+  --rule-strong: rgba(20, 19, 18, 0.42);
+  --shadow-print: 6px 6px 0 var(--ink);
+  --shadow-print-sm: 3px 3px 0 var(--ink);
+
+  /* — Tipografia — */
+  --font-sans: var(--font-instrument), "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-serif: var(--font-instrument-serif), "Times New Roman", serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* — Escala tipográfica fluida — */
+  --step--2: clamp(0.62rem, 0.6rem + 0.1vw, 0.68rem);
+  --step--1: clamp(0.72rem, 0.69rem + 0.15vw, 0.8rem);
+  --step-0: clamp(0.94rem, 0.9rem + 0.2vw, 1.05rem);
+  --step-1: clamp(1.1rem, 1rem + 0.5vw, 1.32rem);
+  --step-2: clamp(1.35rem, 1.15rem + 1vw, 1.85rem);
+  --step-3: clamp(1.7rem, 1.3rem + 2vw, 2.75rem);
+  --step-4: clamp(2.3rem, 1.5rem + 3.6vw, 4.4rem);
+  --step-5: clamp(3rem, 1.4rem + 7vw, 7rem);
+  --step-6: clamp(3.8rem, 1rem + 12vw, 12rem);
+
+  /* — Espaçamento / grade — */
+  --gutter: clamp(1rem, 3.2vw, 3.25rem);
+  --section-y: clamp(4.5rem, 9vw, 10rem);
+  --maxw: 1680px;
+
+  /* — Movimento — */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+  --dur-fast: 220ms;
+  --dur-base: 420ms;
+  --dur-slow: 780ms;
+
+  /* — Camadas — */
+  --z-canvas: 0;
+  --z-content: 10;
+  --z-header: 60;
+  --z-cursor: 90;
+  --z-drawer: 100;
+  --z-modal: 110;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 1ms;
+    --dur-base: 1ms;
+    --dur-slow: 1ms;
+  }
+}

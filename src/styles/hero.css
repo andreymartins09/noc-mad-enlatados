@@ -1,0 +1,399 @@
+/* ============================================================================
+   HERO — abertura cinematográfica
+   ========================================================================== */
+
+.hero {
+  --hero-mx: 0;
+  --hero-my: 0;
+  position: relative;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--paper);
+}
+
+.hero__canvasWrap {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  opacity: 0;
+  transition: opacity 1400ms var(--ease-out-quint);
+}
+
+.hero.is-ready .hero__canvasWrap {
+  opacity: 1;
+}
+
+.hero-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+/* Fallback estático quando WebGL não está disponível */
+.hero-canvas--fallback {
+  background:
+    radial-gradient(circle at 62% 42%, rgba(18, 18, 255, 0.22), transparent 42%),
+    radial-gradient(circle at 38% 62%, rgba(255, 159, 176, 0.34), transparent 46%),
+    repeating-radial-gradient(
+      circle at 55% 48%,
+      rgba(20, 19, 18, 0.16) 0 1px,
+      transparent 1px 9px
+    ),
+    var(--paper);
+}
+
+.hero__gridOverlay {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background-image: linear-gradient(
+      to right,
+      var(--rule-soft) 1px,
+      transparent 1px
+    );
+  background-size: calc(100% / 6) 100%;
+  mask-image: linear-gradient(to bottom, black 0%, transparent 42%);
+  -webkit-mask-image: linear-gradient(to bottom, black 0%, transparent 42%);
+  opacity: 0.7;
+}
+
+.hero__content {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  padding-bottom: clamp(1rem, 2.4vw, 1.8rem);
+  padding-top: clamp(6rem, 14vh, 10rem);
+  min-height: 100svh;
+  justify-content: flex-end;
+}
+
+.hero__topline {
+  position: absolute;
+  top: clamp(4.6rem, 9vw, 6.4rem);
+  left: var(--gutter);
+  right: var(--gutter);
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  opacity: 0;
+  transform: translateY(-8px);
+  transition: opacity 700ms var(--ease-out-quint) 260ms,
+    transform 900ms var(--ease-out-expo) 260ms;
+}
+
+.hero.is-ready .hero__topline {
+  opacity: 1;
+  transform: none;
+}
+
+.hero__kicker {
+  color: var(--ink-soft);
+}
+
+.hero__kickerStrong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.hero__titleBlock {
+  margin-top: auto;
+  margin-bottom: clamp(1.5rem, 4vh, 3rem);
+}
+
+.hero__eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--1);
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  margin-bottom: clamp(0.6rem, 1.4vw, 1.1rem);
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 800ms var(--ease-out-quint) 200ms,
+    transform 900ms var(--ease-out-expo) 200ms;
+}
+
+.hero.is-ready .hero__eyebrow {
+  opacity: 1;
+  transform: none;
+}
+
+.hero__rule {
+  display: inline-block;
+  width: clamp(24px, 5vw, 64px);
+  height: 1.5px;
+  background: var(--ink);
+}
+
+.hero__title {
+  font-size: clamp(3.4rem, 14.4vw, 15rem);
+  line-height: 0.79;
+  letter-spacing: -0.055em;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-wrap: balance;
+}
+
+.hero__word {
+  display: block;
+  overflow: hidden;
+  transform: translate3d(
+    calc(var(--hero-mx) * -10px),
+    calc(var(--hero-my) * -6px),
+    0
+  );
+  transition: transform 900ms var(--ease-out-expo);
+  will-change: transform;
+}
+
+.hero__word > span {
+  display: block;
+  transform: translateY(105%) rotate(2.5deg);
+  transform-origin: left bottom;
+  transition: transform 1300ms var(--ease-out-expo);
+}
+
+.hero__word[data-word="1"] > span {
+  transition-delay: 120ms;
+}
+.hero__word[data-word="2"] > span {
+  transition-delay: 240ms;
+}
+.hero__word[data-word="3"] > span {
+  transition-delay: 360ms;
+}
+
+.hero.is-ready .hero__word > span {
+  transform: none;
+}
+
+/* Palavra "o" em serifa itálica: um respiro editorial */
+.hero__word--serif {
+  align-self: flex-end;
+  margin-right: clamp(0.5rem, 4vw, 5rem);
+  margin-top: -0.06em;
+  margin-bottom: -0.02em;
+}
+
+.hero__word--serif > span {
+  font-size: 0.92em;
+  letter-spacing: 0;
+  color: var(--blue);
+  transform: translateY(105%) rotate(-6deg);
+}
+
+.hero.is-ready .hero__word--serif > span {
+  transform: none;
+}
+
+.hero__subRow {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: clamp(1.5rem, 4vw, 4rem);
+  flex-wrap: wrap;
+  margin-top: clamp(1.2rem, 2.6vw, 2.2rem);
+  padding-top: clamp(1rem, 2vw, 1.6rem);
+  border-top: 1px solid var(--rule);
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 900ms var(--ease-out-quint) 620ms,
+    transform 1100ms var(--ease-out-expo) 620ms;
+}
+
+.hero.is-ready .hero__subRow {
+  opacity: 1;
+  transform: none;
+}
+
+.hero__sub {
+  max-width: 42ch;
+  font-size: var(--step-0);
+  line-height: 1.5;
+  color: var(--ink-soft);
+}
+
+.hero__actions {
+  display: flex;
+  gap: 0.65rem;
+  flex-wrap: wrap;
+}
+
+.hero__foot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding-top: clamp(0.6rem, 1.4vw, 1.1rem);
+  border-top: 1px solid var(--rule);
+  opacity: 0;
+  transition: opacity 1000ms var(--ease-out-quint) 860ms;
+}
+
+.hero.is-ready .hero__foot {
+  opacity: 1;
+}
+
+.hero__scroll {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.hero__scrollLine {
+  position: relative;
+  display: block;
+  width: 1.5px;
+  height: 34px;
+  background: var(--rule-strong);
+  overflow: hidden;
+}
+
+.hero__scrollLine::after {
+  content: "";
+  position: absolute;
+  top: -34px;
+  left: 0;
+  width: 1.5px;
+  height: 34px;
+  background: var(--ink);
+  animation: hero-scroll 2.4s var(--ease-in-out-quart) infinite;
+}
+
+@keyframes hero-scroll {
+  0% {
+    transform: translateY(0);
+  }
+  60%,
+  100% {
+    transform: translateY(68px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__scrollLine::after {
+    animation: none;
+  }
+}
+
+.hero__ticker {
+  flex: 1;
+  overflow: hidden;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 12%,
+    black 88%,
+    transparent
+  );
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 12%,
+    black 88%,
+    transparent
+  );
+}
+
+.hero__tickerInner {
+  display: flex;
+  gap: 1.4rem;
+  font-family: var(--font-mono);
+  font-size: var(--step--2);
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink-mute);
+  white-space: nowrap;
+  animation: ticker 26s linear infinite;
+}
+
+.hero__tickerInner > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+.hero__tickerSep {
+  color: var(--orange);
+}
+
+@keyframes ticker {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__tickerInner {
+    animation: none;
+  }
+}
+
+.hero__coords {
+  color: var(--ink-mute);
+  white-space: nowrap;
+}
+
+.hero__noise {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='200' height='200' filter='url(%23n)' opacity='0.22'/%3E%3C/svg%3E");
+}
+
+@media (max-width: 900px) {
+  .hero__title {
+    font-size: clamp(3rem, 17vw, 8rem);
+  }
+  .hero__topline {
+    flex-direction: column;
+    gap: 0.3rem;
+    top: clamp(4.4rem, 12vw, 6rem);
+  }
+  .hero__kicker--right {
+    display: none;
+  }
+  .hero__word--serif {
+    margin-right: 0.4rem;
+  }
+  .hero__subRow {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+  }
+  .hero__coords {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero__content {
+    padding-top: 5.5rem;
+  }
+  .hero__actions {
+    width: 100%;
+  }
+  .hero__actions .btn {
+    flex: 1;
+    min-width: 0;
+  }
+  .hero__gridOverlay {
+    background-size: calc(100% / 3) 100%;
+  }
+}
